@@ -1,0 +1,29 @@
+# Assignment 2 - Variables
+# Student Information Card
+
+full_name = "Davou Lucky Hosea"
+age = 20
+department = "Computer Science"
+school = "Plateau State University"
+level = "200 Level"
+state = "Plateau State"
+favourite_color = "Blue"
+favourite_food = "Rice"
+
+#Bonus Vars
+Birth_year= 2006
+Current_year= detetime.now().year
+
+print("====================================")
+print("      STUDENT INFORMATION CARD")
+print("====================================")
+print("Full Name       :", full_name)
+print("Age             :", age)
+print("Department      :", department)
+print("School          :", school)
+print("Level           :", level)
+print("State           :", state)
+print("Favourite Color :", favourite_color)
+print("Favourite Food  :", favourite_food)
+print("====================================")
+print("Current Year - Birth Year = current_year - birth_year")
